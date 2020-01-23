@@ -2,10 +2,9 @@
 
 **Need statement:** Lizards, snakes, spiders which live in arid areas protect themselves from predators by digging themselves in sand. A insect and reptile, museum wishes to mimic this action through a robot.
 
-1.
-  1. 1Question and answers
+1.1. Question and answers
 
-|   **Sl.no** |   **Questions** |   **Answers** | **Objectives/**** Function/ ****Constraints** |
+|   **Sl.no** |   **Questions** |   **Answers** | **Objectives/** Function/ **Constraints** |
 | --- | --- | --- | --- |
 | 1. | What should the device resemble? | It should resemble like any of the land dwelling animals like snakes, salamander, cockroaches, etc | Objective |
 | 2. | What are the functions that you expect from the device? | It should try to cover at least to some extent by sand | function |
