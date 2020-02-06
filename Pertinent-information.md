@@ -14,6 +14,13 @@ Some biomimetic processes have been in use for years. An example is the artifici
 
 ### 1.Spider quadruped robot
 
+
+
+![](https://oscarliang.com/ctt/uploads/2013/03/IMAG0650.jpg)
+
+
+
+
 Legged robots are great!  They can handle terrain better than their wheeled counterparts and move in varied and animalistic ways. However, this makes legged robots more complicated, and less accessible to many makers.
 
 Let&#39;s get a four-legged robot (also known as a quadruped) walking. I will take you through a common walk style (called gait) and show you how to program it on an Arduino.
@@ -75,6 +82,11 @@ Components and supplies
 
 ### 2.Mudskipper bot
 
+
+![](https://tse2.mm.bing.net/th?id=OIP.xPUzrct2yUKZjGe1Qk9Y3AHaEc&pid=Api&P=0&w=289&h=174)
+
+
+
 A simplified robot with two green front limbs shows off its ability to move along a treacherous granular surface without slipping backward or digging itself into a pit. The secret: smart use of a big(white) tail. The tail-assisted gait may help explain how vertebrates could cope with slippery slopes.
 
 The African mudskipper observations of the mudskipper helped the scientists to create the new invention. This was called as the Muddy Bot which can wriggles over sand using limbs that resemble a mudskipper&#39;s powerful fins and tails.
@@ -92,6 +104,11 @@ The muddy Bot mudskipper invention was proved that can Mimics Ancient Land Anima
 
 
 ### 3.Crawling Arduino  Robot
+
+
+![](https://tse3.mm.bing.net/th?id=OIP.uZZ4dZxLbKYgd7HNzLlqXQHaE7&pid=Api&P=0&w=237&h=159)
+
+
 
 Components and sub components
 
@@ -131,11 +148,20 @@ The other advantage of 3D printing is that students can change and add to it. We
 
 ### 4. Hopping bot
 
+![](https://www.scientificamerican.com/sciam/cache/file/22695D32-212C-4BAB-AEAABB8CA8DB7AD9.jpg?w=590&h=393&4A7F31B9-6778-4B57-837B467E07F473BE)
+
+
+
+
 Here is a simple running robot which you can easily make yourself. It has two C wheels driven by one plastic geared DC motor (100 RPM). The legs are made from PVC pipe.  Small humps were made on the outer side of each leg using hot glue. this kind of legs are known as wheg. Wheeled leg. It is actually hopping between the steps. Its motion is like Kangaroo.
 
 The theories of aero- and hydrodynamics predict animal movement and device design in air and water through the computation of lift, drag and thrust forces. Although models of terrestrial legged locomotion have focused on interactions with solid ground, many animals move on substrates that flow in response to intrusion. However, locomotor-ground interaction models on such flowable ground are often unavailable. We developed a force model for arbitrarily-shaped legs and bodies moving freely in granular media, and used this &quot;tetra dynamics&quot; to predict a small legged robot&#39;s locomotion on granular media using various leg shapes and stride frequencies. Our study reveals a complex but generic dependence of stresses in granular media on intruder depth, orientation, and movement direction and gives insight into the effects of leg morphology and kinematics on movement.
 
 ### 5.Lizard Bot
+
+
+![](https://tse4.mm.bing.net/th?id=OIP.o4KrJG-GTFJ8tBVU84rvHwHaHa&pid=Api&P=0&w=300&h=300)
+
 
 This is bionic robot-lizard. It is control walking by three servos, the walking shape is imitate lizards and looks flexible and vivid. Infrared module is equipped, we can control the lizard walk by remote controller.
 
