@@ -55,3 +55,11 @@ Interface specification details:
 | Material interaction | 0 | 0 | 
 | Spatial interaction | 1 | 1 | 
 
+Interface specification details:
+| Types | Notifying unit | Movement unit |
+| --- | --- | --- |
+| Energy interaction | -| - | 
+| Data interaction | Receive the input from ultrasonic sensor to change the direction | 0 | 
+| Material interaction | - | - |
+| Spatial interaction |1.The subsystems are connected each other.When obstacle is sensed led blinks.|1.The subsystems are connected each other.System moves in forward or backward direction.|
+|  |2.Sensing unit is connected.|2.Sensing unit is connected.|
